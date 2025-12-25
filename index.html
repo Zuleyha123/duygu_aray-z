@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Lyric Emotion AI - Şarkı Sözü Duygu Analizi</title>
+    <style>
+        body, html {
+            margin: 0;
+            padding: 0;
+            height: 100%;
+            width: 100%;
+            overflow: hidden;
+            font-family: 'Inter', -apple-system, sans-serif;
+            background-color: #f8f9fa;
+        }
+        /* Yükleme barı animasyonu */
+        .loading-bar {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 4px;
+            background: #eee;
+            z-index: 9999;
+        }
+        .loading-bar::after {
+            content: "";
+            display: block;
+            width: 40%;
+            height: 100%;
+            background: #333;
+            animation: loading 2s infinite ease-in-out;
+        }
+        @keyframes loading {
+            from { margin-left: -40%; }
+            to { margin-left: 100%; }
+        }
+        iframe {
+            width: 100%;
+            height: 100vh;
+            border: none;
+            display: block;
+        }
+    </style>
+</head>
+<body>
+    <div class="loading-bar"></div>
+    
+    <iframe 
+        src="https://huggingface.co/spaces/Zuleyha55/sarki-duygu-analizi" 
+        allow="accelerometer; gyroscope; encrypted-media; picture-in-picture;" 
+        sandbox="allow-forms allow-modals allow-popups allow-popups-to-escape-sandbox allow-same-origin allow-scripts"
+        allowfullscreen>
+    </iframe>
+</body>
+</html>
